@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AFTERLIGHT</title>
+<meta name="description" content="A quiet collection of photographs, fragments, and everything time couldn't take away.">
+<meta name="theme-color" content="#090909">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- PASSWORD GATE: paste your existing gate (markup + script) here, unchanged. This redesign does not replace, restyle or secure it. -->
+<div class="grain" aria-hidden="true"></div><div class="curtain" aria-hidden="true"></div><div class="cursor" aria-hidden="true"></div>
+<header class="nav">
+ <a href="#top" aria-label="AFTERLIGHT, back to top"><img src="assets/logo/favicon.svg" alt="" width="28" height="28"></a>
+ <nav aria-label="Main"><a href="#archive">Archive</a><a href="#fragments">Fragments</a><a href="#about">About</a><button id="sound" type="button" aria-pressed="false">Sound off</button></nav>
+</header>
+<main id="top">
+<section class="hero" aria-label="Opening">
+ <div class="hero-bg" id="heroBg"></div>
+ <div>
+  <img class="logo s" style="--i:0" src="assets/logo/afterlight.svg" alt="AFTERLIGHT" width="260" height="52">
+  <p class="sub s" style="--i:1">An archive of quiet light</p>
+  <h1><span class="s" style="--i:2">The world moves on.</span><span class="s" style="--i:3">Some moments remain.</span></h1>
+  <p class="lead s" style="--i:4">A quiet collection of photographs, fragments, and everything time couldn't take away.</p>
+  <a class="enter s" style="--i:5" href="#archive">Enter the Archive</a>
+ </div>
+</section>
+<section id="archive"><h2>The Archive</h2><div id="grid" class="grid"></div></section>
+<section id="fragments" class="alt"><h2>Words Between Moments</h2>
+ <div class="pieces">
+  <p class="p reveal">The light leaves first.<br>What it touched stays a little longer,<br>in the room, in the hands,<br>in the photograph.</p>
+  <p class="p bn reveal" lang="bn">আলো চলে যায়,<br>স্মৃতি থেকে যায়।</p>
+  <p class="p reveal">I never take a photograph to remember. I take it so the afternoon cannot finish without me.</p>
+  <p class="p bn reveal" lang="bn">সব আলো একদিন নিভে যায়,<br>কিছু ছবি তবুও জেগে থাকে।</p>
+  <p class="p reveal">The smell of rain on a street I no longer walk. Somewhere, it is still raining there.</p>
+ </div>
+</section>
+<section id="about"><h2>A little about me</h2>
+ <div class="ab">
+  <h3 data-f="name"></h3><p class="big" data-f="intro"></p>
+  <div class="two"><div><h4>Interests</h4><p data-f="interests"></p></div><div><h4>Photography philosophy</h4><p data-f="philosophy"></p></div></div>
+  <blockquote data-f="quote"></blockquote>
+ </div>
+</section>
+</main>
+<footer class="credits">
+ <img class="mark-lg" src="assets/logo/favicon.svg" alt="" width="56" height="56">
+ <p class="end reveal">Some moments deserve to exist forever.</p>
+ <p class="small">© <span id="yr"></span> AFTERLIGHT. Beyond the moment. Beyond time.</p>
+ <a class="enter" href="#top">Back to top</a>
+</footer>
+<div id="viewer" class="viewer" role="dialog" aria-modal="true" aria-label="Photograph viewer" hidden>
+ <button id="vClose" class="vx" type="button">Close</button>
+ <div class="stage"><img id="vImg" alt=""></div>
+ <div class="info"><h3 id="vTitle"></h3><p id="vMeta" class="meta"></p><p id="vCap"></p><p id="vWrite" class="writing"></p>
+  <div class="ctl"><button id="vPrev" type="button">Previous</button><span id="vNum"></span><button id="vNext" type="button">Next</button></div></div>
+</div>
+<aside id="manage" class="manage" aria-label="Manage gallery" hidden>
+ <div class="mh"><strong>Manage</strong><button id="mClose" type="button">Close</button></div>
+ <p class="warn">This edits a working copy in your browser only. It does not upload photos. Upload JPG files to assets/images/ with your hosting File Manager or FTP. Then press Copy manifest and paste it over galleryImages in script.js.</p>
+ <div id="mList"></div>
+ <textarea id="mOut" readonly hidden aria-label="Manifest code"></textarea>
+ <div class="mf"><button id="mAdd" type="button">Add entry</button><button id="mCopy" type="button">Copy manifest</button></div>
+</aside>
+<script src="script.js"></script>
+</body>
+</html>
